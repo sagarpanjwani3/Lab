@@ -1,0 +1,144 @@
+{
+  "id": "0c15a9d8-c13c-4fc1-ba32-74b5a69322c1",
+  "version": "2.0",
+  "name": "Lab 5 Task 1",
+  "url": "https://www.google.com",
+  "tests": [{
+    "id": "89fcccc1-3316-4105-8db5-0dd5e495f34f",
+    "name": "Untitled",
+    "commands": [{
+      "id": "11d03187-8d1b-4302-ae86-92376b545d55",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0b0778e2-1f3e-4c66-ae85-fa5cde0a0980",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "785x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "36d373b0-4d2d-40f9-a0c4-7ac1ebbd789c",
+      "comment": "",
+      "command": "click",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f7e1cfcb-4722-48f8-89ac-c68333b7e285",
+      "comment": "",
+      "command": "click",
+      "target": "css=#sBQTL > .wM6W7d > span",
+      "targets": [
+        ["css=#sBQTL > .wM6W7d > span", "css:finder"],
+        ["xpath=//div[@id='sBQTL']/div/span", "xpath:idRelative"],
+        ["xpath=//li[5]/div/div[2]/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'what is selenium ide')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c2316d7e-9a3f-4ea7-97ec-095b2efcc8be",
+      "comment": "",
+      "command": "click",
+      "target": "css=.MjjYud:nth-child(4) .LC20lb:nth-child(1)",
+      "targets": [
+        ["css=.MjjYud:nth-child(4) .LC20lb:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='rso']/div[4]/div/div/div/div/div/div/span/a/h3", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div/div/div/div/div/span/a/h3", "xpath:position"],
+        ["xpath=//h3[contains(.,'Open source record and playback test automation for the web')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9c25c001-c674-4979-b60d-f452ff747df9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.pluginWrapper:nth-child(3) > .button",
+      "targets": [
+        ["css=.pluginWrapper:nth-child(3) > .button", "css:finder"],
+        ["xpath=//a[contains(text(),'Latest zip')]", "xpath:link"],
+        ["xpath=//a[contains(@href, 'https://github.com/SeleniumHQ/selenium-ide/releases/latest')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win4066",
+      "windowTimeout": 2000
+    }, {
+      "id": "4b7b8d0e-4b97-4bdd-bdb0-a725d067ccf2",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win4066}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bcda47f1-4da5-429e-b224-394ef4f38978",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,308.79998779296875)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e46dfbf-6622-451e-ae8c-17461f3654a6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.mb-3 > .flex-1",
+      "targets": [
+        ["css=.mb-3 > .flex-1", "css:finder"],
+        ["xpath=//div[@id='repo-content-pjax-container']/div/div/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//turbo-frame/div/div/div/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d02c1b65-b0c5-4452-a856-136f66d22b5a",
+      "comment": "",
+      "command": "click",
+      "target": "css=#issues-tab > span:nth-child(2)",
+      "targets": [
+        ["css=#issues-tab > span:nth-child(2)", "css:finder"],
+        ["xpath=//a[@id='issues-tab']/span", "xpath:idRelative"],
+        ["xpath=//li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Issues')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b9634ef-157a-4905-bd76-a62e4d95f90c",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c2398014-e549-4542-adc8-f42c925a3e48",
+      "comment": "",
+      "command": "click",
+      "target": "id=repository-container-header",
+      "targets": [
+        ["id=repository-container-header", "id"],
+        ["css=#repository-container-header", "css:finder"],
+        ["xpath=//div[@id='repository-container-header']", "xpath:attributes"],
+        ["xpath=//main[@id='js-repo-pjax-container']/div", "xpath:idRelative"],
+        ["xpath=//main/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "1bb9c701-d133-4c33-9d62-45708b309b1c",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["89fcccc1-3316-4105-8db5-0dd5e495f34f"]
+  }],
+  "urls": ["https://www.google.com/"],
+  "plugins": []
+}

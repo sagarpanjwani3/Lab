@@ -1,0 +1,151 @@
+{
+  "id": "dc3df12d-186a-43fc-b394-1b2ad7e48d78",
+  "version": "2.0",
+  "name": "task 5",
+  "url": "http://testphp.vulnweb.com/login.php",
+  "tests": [{
+    "id": "13cd302d-9fb1-40e5-a22b-f44af5ed45ae",
+    "name": "Untitled",
+    "commands": [{
+      "id": "a956e136-5a3b-4483-850d-4c637b7e5204",
+      "comment": "",
+      "command": "open",
+      "target": "http://testphp.vulnweb.com/login.php",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "986bea24-7673-4077-b807-bcacbaa9fc8c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "785x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a50dc739-c837-40e6-9e5c-e13c3a6f9047",
+      "comment": "",
+      "command": "click",
+      "target": "name=searchFor",
+      "targets": [
+        ["name=searchFor", "name"],
+        ["css=input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='searchFor']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7d0757bd-05e1-48af-8ce0-1fda18f8ec76",
+      "comment": "",
+      "command": "type",
+      "target": "name=searchFor",
+      "targets": [
+        ["name=searchFor", "name"],
+        ["css=input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='searchFor']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": "<script>alert('XSS')</script>"
+    }, {
+      "id": "aeeac1fb-2c7b-4412-b19a-e0285b1f3849",
+      "comment": "",
+      "command": "click",
+      "target": "name=goButton",
+      "targets": [
+        ["name=goButton", "name"],
+        ["css=input:nth-child(3)", "css:finder"],
+        ["xpath=//input[@name='goButton']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a0ad552e-5c42-4a43-9071-38f75c29076d",
+      "comment": "",
+      "command": "click",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a529df52-6aa3-4052-b882-083701f35c2c",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=guestbook",
+      "targets": [
+        ["linkText=guestbook", "linkText"],
+        ["css=a:nth-child(6)", "css:finder"],
+        ["xpath=//a[contains(text(),'guestbook')]", "xpath:link"],
+        ["xpath=//div[@id='globalNav']/table/tbody/tr/td/a[6]", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'guestbook.php')]", "xpath:href"],
+        ["xpath=//a[6]", "xpath:position"],
+        ["xpath=//a[contains(.,'guestbook')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f149b579-7bb7-4d1c-a618-183ee476252a",
+      "comment": "",
+      "command": "click",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=textarea", "css:finder"],
+        ["xpath=//textarea[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/form/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "04bb93d3-5ff7-4b71-8187-20e9a409f2f5",
+      "comment": "",
+      "command": "click",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=textarea", "css:finder"],
+        ["xpath=//textarea[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/form/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "902a165c-7007-401c-a917-d2050018fc07",
+      "comment": "",
+      "command": "type",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=textarea", "css:finder"],
+        ["xpath=//textarea[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/form/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "<script>alert('XSS')</script>"
+    }, {
+      "id": "8cbb9917-4c21-45da-a0fb-0ce27a8e81f9",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit",
+      "targets": [
+        ["name=submit", "name"],
+        ["css=input:nth-child(4)", "css:finder"],
+        ["xpath=//input[@name='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "621a8620-0894-4b7b-a845-91633130471b",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["13cd302d-9fb1-40e5-a22b-f44af5ed45ae"]
+  }],
+  "urls": ["http://testphp.vulnweb.com/login.php"],
+  "plugins": []
+}

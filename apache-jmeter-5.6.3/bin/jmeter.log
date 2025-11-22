@@ -1,0 +1,22 @@
+2025-11-10 22:22:29,067 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-11-10 22:22:29,129 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2025-11-10 22:22:29,132 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2025-11-10 22:22:29,168 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-11-10 22:22:29,168 INFO o.a.j.JMeter: Version 5.6.3
+2025-11-10 22:22:29,168 INFO o.a.j.JMeter: java.version=24
+2025-11-10 22:22:29,169 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-11-10 22:22:29,169 INFO o.a.j.JMeter: os.name=Windows 11
+2025-11-10 22:22:29,169 INFO o.a.j.JMeter: os.arch=amd64
+2025-11-10 22:22:29,169 INFO o.a.j.JMeter: os.version=10.0
+2025-11-10 22:22:29,169 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-11-10 22:22:29,170 INFO o.a.j.JMeter: java.awt.headless=null
+2025-11-10 22:22:29,170 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-11-10 22:22:29,170 INFO o.a.j.JMeter: Available Processors =4
+2025-11-10 22:22:29,221 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-11-10 22:22:29,222 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-11-10 22:22:29,222 INFO o.a.j.JMeter: JMeterHome=C:\Users\rs030\Downloads\Programs\logs\apache-jmeter-5.6.3
+2025-11-10 22:22:29,223 INFO o.a.j.JMeter: user.dir  =C:\Users\rs030\Downloads\Programs\logs\apache-jmeter-5.6.3\bin
+2025-11-10 22:22:29,227 INFO o.a.j.JMeter: PWD       =C:\Users\rs030\Downloads\Programs\logs\apache-jmeter-5.6.3\bin
+2025-11-10 22:22:34,192 INFO o.a.j.JMeter: IP: 192.168.56.1 Name: Sagar FullName: Sagar
+2025-11-10 22:22:34,225 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-11-10 22:22:35,189 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme

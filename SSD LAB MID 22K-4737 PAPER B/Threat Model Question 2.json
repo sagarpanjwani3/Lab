@@ -1,0 +1,1547 @@
+{
+  "version": "2.5.0",
+  "summary": {
+    "title": "Lab mid Question 2",
+    "owner": "",
+    "description": "",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "New STRIDE diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.5.0",
+        "cells": [
+          {
+            "position": {
+              "x": -1035.000000000001,
+              "y": -174.99999999999937
+            },
+            "size": {
+              "width": 230,
+              "height": 910
+            },
+            "attrs": {
+              "label": {
+                "text": "Un Trusted Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "df4ee8bb-d61f-477b-8681-3797f8d81ab3",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Un Trusted Zone",
+              "description": "Untrusted Zone \n\nInternet Available",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": -805.0000000000009,
+              "y": -204.99999999999932
+            },
+            "size": {
+              "width": 1230,
+              "height": 940
+            },
+            "attrs": {
+              "label": {
+                "text": "Semi-Trust Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "7ee0697d-42ec-4eb9-9861-3d8fa5e7ca90",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Semi-Trust Zone",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 424.999999999999,
+              "y": -204.9999999999992
+            },
+            "size": {
+              "width": 600,
+              "height": 950
+            },
+            "attrs": {
+              "label": {
+                "text": "Trusted Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "4cf48777-ea61-47a2-ae47-787233be8333",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trusted Zone",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": -1020,
+              "y": 200
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Customer"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "1d4b4e33-d605-41bd-830b-9c40c101a6db"
+                },
+                {
+                  "group": "right",
+                  "id": "fca3acea-9226-4574-9281-ca3c234153eb"
+                },
+                {
+                  "group": "bottom",
+                  "id": "bc284cee-32cf-41d0-bf2b-6d21336bb1db"
+                },
+                {
+                  "group": "left",
+                  "id": "914829d2-750f-404f-9259-0cc95f84f574"
+                }
+              ]
+            },
+            "id": "65e5f587-1b00-4120-8b88-7b81c015451d",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Customer",
+              "description": "Order Food",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "id": "f285db7d-27b9-429e-8d7c-1f97b1110956",
+                  "title": "No Suggestions available",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Attacker Spoof The Customer because this is the untrusted zone so with the help of internet he can spoof the customer identity",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": "09 - 10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": -260,
+              "y": 550
+            },
+            "size": {
+              "width": 210,
+              "height": 130
+            },
+            "attrs": {
+              "text": {
+                "text": "Food Delivery\n System"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "063daa82-035a-4658-a358-d4949cf28320"
+                },
+                {
+                  "group": "right",
+                  "id": "5bd694d2-6969-4cf0-bb40-979aeb6c1ef8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+                },
+                {
+                  "group": "left",
+                  "id": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+                }
+              ]
+            },
+            "id": "1c2d1713-e7b2-4cb9-ada8-6be352a4c4a1",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Process",
+              "name": "Food Delivery\n System",
+              "description": "Web Page for Delivering Food To Customers",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "aeb24b1c-ff36-4b67-9500-77fc77c54c58",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "Attacker spoof the customer and access the Food Delivery System ",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": "06-08"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 720,
+              "y": 500
+            },
+            "size": {
+              "width": 190,
+              "height": 120
+            },
+            "attrs": {
+              "text": {
+                "text": "Payment System"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "063daa82-035a-4658-a358-d4949cf28320"
+                },
+                {
+                  "group": "right",
+                  "id": "5bd694d2-6969-4cf0-bb40-979aeb6c1ef8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+                },
+                {
+                  "group": "left",
+                  "id": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+                }
+              ]
+            },
+            "id": "7f3d949b-d4ac-41f4-9337-55a4b069cd05",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Process",
+              "name": "Payment System",
+              "description": "Contain the Financial Details of Customer",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": true,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "2c9a948b-0988-4b38-a748-160aeb534987",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Attacker can Steal the Financial data of customer from the Payment System",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": "09 - 10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 130,
+              "y": 50
+            },
+            "size": {
+              "width": 210,
+              "height": 120
+            },
+            "attrs": {
+              "text": {
+                "text": "Creative Invoice"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "063daa82-035a-4658-a358-d4949cf28320"
+                },
+                {
+                  "group": "right",
+                  "id": "5bd694d2-6969-4cf0-bb40-979aeb6c1ef8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+                },
+                {
+                  "group": "left",
+                  "id": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+                }
+              ]
+            },
+            "id": "6eb59eb6-c684-4901-98cc-e84acfb9c712",
+            "zIndex": 4,
+            "data": {
+              "type": "tm.Process",
+              "name": "Creative Invoice",
+              "description": "Generate Invoices or Bills to Customer",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": -280,
+              "y": -140
+            },
+            "size": {
+              "width": 160,
+              "height": 110
+            },
+            "attrs": {
+              "text": {
+                "text": "  Food Ordering  \nProcess"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "063daa82-035a-4658-a358-d4949cf28320"
+                },
+                {
+                  "group": "right",
+                  "id": "5bd694d2-6969-4cf0-bb40-979aeb6c1ef8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+                },
+                {
+                  "group": "left",
+                  "id": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+                }
+              ]
+            },
+            "id": "34fba62e-c50e-4731-b267-2550e91d99c7",
+            "zIndex": 5,
+            "data": {
+              "type": "tm.Process",
+              "name": "  Food Ordering  \nProcess",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 650,
+              "y": 0
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Fast Food\n Restaurant Staff"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "1d4b4e33-d605-41bd-830b-9c40c101a6db"
+                },
+                {
+                  "group": "right",
+                  "id": "fca3acea-9226-4574-9281-ca3c234153eb"
+                },
+                {
+                  "group": "bottom",
+                  "id": "bc284cee-32cf-41d0-bf2b-6d21336bb1db"
+                },
+                {
+                  "group": "left",
+                  "id": "914829d2-750f-404f-9259-0cc95f84f574"
+                }
+              ]
+            },
+            "id": "487fe7dd-bce1-41e6-8a07-7e270bf4115e",
+            "zIndex": 6,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Fast Food\n Restaurant Staff",
+              "description": "Make Food for Customers",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 130,
+              "y": 300
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Food Item Details"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "11475b4b-5536-4b2a-b6d1-34080b9976a9"
+                },
+                {
+                  "group": "right",
+                  "id": "1a5f070e-b1bb-4f19-90ea-a7300d4a5b17"
+                },
+                {
+                  "group": "bottom",
+                  "id": "7e79b495-5a42-43ce-9ac0-09dc09d14cb1"
+                },
+                {
+                  "group": "left",
+                  "id": "0751e639-dc13-45be-b614-bbcca4ff058d"
+                }
+              ]
+            },
+            "id": "12ac333e-7e72-49b5-a224-5876c3f41f36",
+            "zIndex": 7,
+            "data": {
+              "type": "tm.Store",
+              "name": "Food Item Details",
+              "description": "Check Availability",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": true,
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Bill",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Bill"
+            ],
+            "id": "45f921be-9cae-4ac3-8d24-2ab76f1ea796",
+            "source": {
+              "cell": "65e5f587-1b00-4120-8b88-7b81c015451d",
+              "port": "bc284cee-32cf-41d0-bf2b-6d21336bb1db"
+            },
+            "target": {
+              "cell": "7f3d949b-d4ac-41f4-9337-55a4b069cd05",
+              "port": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+            },
+            "vertices": [
+              {
+                "x": -930,
+                "y": 380
+              },
+              {
+                "x": -870,
+                "y": 340
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ordered Food",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ordered Food"
+            ],
+            "id": "6828784e-fd2a-4f86-8b94-efa269dcd71e",
+            "source": {
+              "x": -960,
+              "y": 200
+            },
+            "target": {
+              "cell": "34fba62e-c50e-4731-b267-2550e91d99c7",
+              "port": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+            },
+            "vertices": [
+              {
+                "x": -810,
+                "y": 140
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Invoice",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Invoice"
+            ],
+            "id": "20696bf0-3fe7-4ec2-8a4b-dc493cb111d5",
+            "source": {
+              "cell": "6eb59eb6-c684-4901-98cc-e84acfb9c712",
+              "port": "063daa82-035a-4658-a358-d4949cf28320"
+            },
+            "target": {
+              "cell": "65e5f587-1b00-4120-8b88-7b81c015451d",
+              "port": "fca3acea-9226-4574-9281-ca3c234153eb"
+            },
+            "vertices": [
+              {
+                "x": -330,
+                "y": 270
+              },
+              {
+                "x": -360,
+                "y": 260
+              },
+              {
+                "x": -770,
+                "y": 180
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ordered Food \nInformation",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ordered Food \nInformation"
+            ],
+            "id": "bc8f430f-50f5-43aa-962d-9b3ee1dc8edd",
+            "source": {
+              "x": -570,
+              "y": 60
+            },
+            "target": {
+              "cell": "487fe7dd-bce1-41e6-8a07-7e270bf4115e",
+              "port": "914829d2-750f-404f-9259-0cc95f84f574"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Available Food Item \nUpdated",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Available Food Item \nUpdated"
+            ],
+            "id": "767ea2e1-1518-4c07-81c1-712a6ebc0861",
+            "source": {
+              "cell": "487fe7dd-bce1-41e6-8a07-7e270bf4115e",
+              "port": "bc284cee-32cf-41d0-bf2b-6d21336bb1db"
+            },
+            "target": {
+              "cell": "12ac333e-7e72-49b5-a224-5876c3f41f36",
+              "port": "1a5f070e-b1bb-4f19-90ea-a7300d4a5b17"
+            },
+            "vertices": [
+              {
+                "x": 290,
+                "y": 310
+              },
+              {
+                "x": 370,
+                "y": 370
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Available Food\nItem",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Available Food\nItem"
+            ],
+            "id": "cc215fe9-c7d2-4046-ae3e-407cc62abe14",
+            "source": {
+              "cell": "12ac333e-7e72-49b5-a224-5876c3f41f36",
+              "port": "11475b4b-5536-4b2a-b6d1-34080b9976a9"
+            },
+            "target": {
+              "cell": "34fba62e-c50e-4731-b267-2550e91d99c7",
+              "port": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+            },
+            "vertices": [
+              {
+                "x": -26,
+                "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Food \nDelivered",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Food \nDelivered"
+            ],
+            "id": "fe2d3121-19c7-48ca-90c4-4c851f87957a",
+            "source": {
+              "cell": "1c2d1713-e7b2-4cb9-ada8-6be352a4c4a1",
+              "port": "a00f9aeb-6bdc-4c31-9b3a-24b2e8dc3391"
+            },
+            "target": {
+              "cell": "65e5f587-1b00-4120-8b88-7b81c015451d",
+              "port": "914829d2-750f-404f-9259-0cc95f84f574"
+            },
+            "vertices": [
+              {
+                "x": -950,
+                "y": 470
+              },
+              {
+                "x": -990,
+                "y": 400
+              },
+              {
+                "x": -1030,
+                "y": 320
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Payment Ordered \nFood Bill",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Payment Ordered \nFood Bill"
+            ],
+            "id": "03c880e8-77c0-4e9a-8bde-d61ea7b19760",
+            "source": {
+              "cell": "7f3d949b-d4ac-41f4-9337-55a4b069cd05",
+              "port": "063daa82-035a-4658-a358-d4949cf28320"
+            },
+            "target": {
+              "cell": "65e5f587-1b00-4120-8b88-7b81c015451d",
+              "port": "fca3acea-9226-4574-9281-ca3c234153eb"
+            },
+            "vertices": [
+              {
+                "x": -750,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Deliver Ordered\nFood",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Deliver Ordered\nFood"
+            ],
+            "id": "5ae971a1-2b2c-407d-97e1-0ab541bd0607",
+            "source": {
+              "cell": "487fe7dd-bce1-41e6-8a07-7e270bf4115e",
+              "port": "bc284cee-32cf-41d0-bf2b-6d21336bb1db"
+            },
+            "target": {
+              "cell": "1c2d1713-e7b2-4cb9-ada8-6be352a4c4a1",
+              "port": "5bd694d2-6969-4cf0-bb40-979aeb6c1ef8"
+            },
+            "vertices": [
+              {
+                "x": 660,
+                "y": 570
+              },
+              {
+                "x": 640,
+                "y": 660
+              },
+              {
+                "x": 600,
+                "y": 690
+              },
+              {
+                "x": 540,
+                "y": 640
+              },
+              {
+                "x": 330,
+                "y": 750
+              },
+              {
+                "x": 360,
+                "y": 595
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Payment Details",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Payment Details"
+            ],
+            "id": "34ccc62d-1194-4c3c-a617-fd196a7c0311",
+            "source": {
+              "cell": "7f3d949b-d4ac-41f4-9337-55a4b069cd05",
+              "port": "063daa82-035a-4658-a358-d4949cf28320"
+            },
+            "target": {
+              "cell": "6eb59eb6-c684-4901-98cc-e84acfb9c712",
+              "port": "78ead7ad-68e2-4ba6-9e1a-307e26cce42b"
+            }
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "",
+    "threatTop": 3
+  }
+}
